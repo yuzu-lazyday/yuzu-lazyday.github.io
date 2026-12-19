@@ -592,6 +592,9 @@ h1 {
   }
 
   .btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     padding: 8px 14px;
     font-size: 0.82rem;
     white-space: nowrap;
