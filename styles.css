@@ -281,6 +281,10 @@ h1 {
   color: #B4A79B;
 }
 
+.metrics-strip-plain .metrics-wait {
+  flex-basis: auto;
+}
+
 .metrics-badge {
   display: inline-block;
   padding: 1px 8px;
@@ -660,6 +664,10 @@ h1 {
     flex-basis: 100%;
     font-size: 0.75rem;
     color: #554C44;
+  }
+
+  .metrics-strip-plain .metrics-wait {
+    flex-basis: auto;
   }
 
   .weather-note {
